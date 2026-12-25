@@ -1,0 +1,52 @@
+{
+	"n": 50,
+	"slug": "050-masses-of-celestial-bodies",
+	"title": {
+		"en": "Masses of celestial bodies",
+		"ua": "Маси небесних тіл"
+	},
+	"short": {
+		"en": "A celestial body cannot be put on scales, but its mass shows in the way it attracts other bodies. The larger the mass of a planet, the faster a satellite must move around it at the same distance. From the period and the size of the satellite’s orbit we find the mass using the law of gravitation and Kepler’s third law refined by Newton. For example, a planet whose moon circles it at the Moon’s distance in half the time is 4 times more massive than the Earth.",
+		"ua": "Небесне тіло не покладеш на терези, але його маса видна з того, як воно притягує інші тіла. Що більша маса планети, то швидше мусить рухатися супутник навколо неї на тій самій відстані. За періодом і розміром орбіти супутника масу знаходять за допомогою закону тяжіння та уточненого Ньютоном третього закону Кеплера. Наприклад, планета, супутник якої на відстані Місяця робить оберт удвічі швидше, у 4 рази масивніша за Землю."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Mass decides almost everything about a body: whether it can keep an atmosphere, whether it becomes a star and how long that star lives. In the 17th century Isaac Newton showed that the same gravitation makes a stone fall and keeps the Moon on its orbit. After that, watching orbits became a way to weigh planets, the Sun and distant stars.",
+			"rules": "According to the law of universal gravitation, two bodies attract each other with a force that grows with their masses and weakens with the square of the distance between them. This force keeps a satellite near its planet. A massive planet pulls harder, so its satellite goes around faster. Newton also found that Kepler’s third law contains the masses of the bodies: the square of the period multiplied by the sum of the two masses is proportional to the cube of the semi-major axis.",
+			"method": "Law of gravitation: F = G·M·m / r², where G is the gravitational constant. Semi-major axis: half of the long diameter of an elliptical orbit. Refined third law in words: for two systems, the ratio of the products T²·(M + m) equals the ratio of the cubes of the semi-major axes. In one line: T1²·(M1 + m1) / (T2²·(M2 + m2)) = a1³ / a2³. If the mass is counted in solar masses, the axis in astronomical units (AU) and the period in years, then M + m = a³ / T². The Sun is about 333,000 times more massive than the Earth.",
+			"example": "First find the pair of bodies: who orbits whom. A planet is usually much lighter than its star and a satellite much lighter than its planet, so the small mass can be neglected. For a star, use M = a³ / T² with AU and years. For a planet with a satellite, compare it with the system of the Earth and the Moon: divide the satellite’s distance by the Moon’s distance and cube the result, then divide by the square of the ratio of the periods. The answer is in Earth masses. For a binary star the formula gives the sum of both masses. To divide the sum, use the center of mass: the star that is several times closer to it is the same number of times heavier.",
+			"mistakes": "Problem 1: a satellite of a planet is 2 times farther from it than the Moon is from the Earth, and its period is 2 times shorter than the Moon’s. Find the planet’s mass in Earth masses, neglecting the masses of the satellites. The ratio of distances cubed is 2³ = 8. The ratio of periods squared is (1/2)² = 1/4. So M = 8 : (1/4) = 32 Earth masses. Problem 2: a planet moves around a star at 2 AU with a period of 2 years. Find the star’s mass, neglecting the planet’s mass. M = 2³ / 2² = 8 / 4 = 2 solar masses. Try it: a planet moves at 4 AU with a period of 4 years. What is the star’s mass? (Answer: 4 solar masses.)",
+			"practice": "The motion of a satellite gives the mass of the planet, not of the satellite, when the satellite is very light. Mercury and Venus have no natural moons, so their masses were refined from the motion of spacecraft near them. Neglecting the Moon, which is about 81 times lighter than the Earth, gives a small error. Common mistakes: squaring the axis and cubing the period instead of the reverse; mixing days and years in one ratio; taking the diameter of the orbit instead of the semi-major axis.",
+			"related": "Kepler's laws (#48); The Earth, the Moon and tides (#90); Properties of stars (#125)"
+		},
+		"ua": {
+			"idea": "Маса визначає в небесного тіла майже все: чи втримає воно атмосферу, чи стане зорею і як довго ця зоря житиме. У XVII столітті Ісаак Ньютон показав, що те саме тяжіння змушує падати камінь і втримує Місяць на орбіті. Відтоді спостереження за орбітами стали способом «зважити» планети, Сонце та далекі зорі.",
+			"rules": "За законом всесвітнього тяжіння два тіла притягуються із силою, що зростає з їхніми масами та слабшає пропорційно квадрату відстані між ними. Ця сила й утримує супутник біля планети. Масивна планета тягне сильніше, тому її супутник обертається швидше. Ньютон також з’ясував, що в третій закон Кеплера входять маси тіл: квадрат періоду, помножений на суму двох мас, пропорційний кубу великої півосі.",
+			"method": "Закон тяжіння: F = G·M·m / r², де G є гравітаційною сталою. Велика піввісь: половина найбільшого діаметра еліптичної орбіти. Уточнений третій закон словами: для двох систем відношення добутків T²·(M + m) дорівнює відношенню кубів великих півосей. Одним рядком: T1²·(M1 + m1) / (T2²·(M2 + m2)) = a1³ / a2³. Якщо масу рахувати в масах Сонця, піввісь в астрономічних одиницях (а. о.), а період у роках, то M + m = a³ / T². Сонце приблизно в 333 000 разів масивніше за Землю.",
+			"example": "Спочатку визначте пару тіл: хто навколо кого рухається. Планета зазвичай набагато легша за свою зорю, а супутник за свою планету, тому меншою масою можна знехтувати. Для зорі користуйтеся формулою M = a³ / T² з а. о. і роками. Планету із супутником порівняйте із системою Земля та Місяць: відстань супутника поділіть на відстань Місяця й піднесіть до куба, а потім поділіть на квадрат відношення періодів. Відповідь вийде в масах Землі. Для подвійної зорі формула дає суму обох мас. Щоб розділити суму, скористайтеся центром мас: зоря, яка в кілька разів ближча до нього, у стільки ж разів важча.",
+			"mistakes": "Задача 1: супутник планети вдвічі далі від неї, ніж Місяць від Землі, а його період удвічі менший, ніж у Місяця. Визначте масу планети в масах Землі, знехтувавши масами супутників. Куб відношення відстаней: 2³ = 8. Квадрат відношення періодів: (1/2)² = 1/4. Отже, M = 8 : (1/4) = 32 маси Землі. Задача 2: планета рухається навколо зорі на відстані 2 а. о. з періодом 2 роки. Визначте масу зорі, знехтувавши масою планети. M = 2³ / 2² = 8 / 4 = 2 маси Сонця. Спробуйте самі: планета рухається на відстані 4 а. о. з періодом 4 роки. Яка маса зорі? (Відповідь: 4 маси Сонця.)",
+			"practice": "Рух дуже легкого супутника дає масу планети, а не самого супутника. Меркурій і Венера не мають природних супутників, тому їхні маси уточнили за рухом космічних апаратів поблизу них. Коли нехтують Місяцем, приблизно в 81 раз легшим за Землю, виникає невелика похибка. Типові помилки: підносити піввісь до квадрата, а період до куба замість навпаки; змішувати в одному відношенні доби та роки; брати діаметр орбіти замість великої півосі.",
+			"related": "Закони Кеплера (#48); Земля, Місяць і припливи (#90); Характеристики зір (#125)"
+		}
+	}
+}

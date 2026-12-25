@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Astronomy",
+	"title": "Astronomy | Learn it, practise it, prove it",
+	"description": "Astronomy for Ukrainian school students: 30 lessons from the night sky to the Big Bang, in Ukrainian and English, with practice and problems.",
+	"siteUrl": "https://astronomy.webart.work",
+	"image": "https://astronomy.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Astronomy | Learn it, practise it, prove it",
+		"description": "Astronomy for Ukrainian school students: 30 lessons from the night sky to the Big Bang, in Ukrainian and English, with practice and problems.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Astronomy | Learn it, practise it, prove it",
+			"description": "Astronomy for Ukrainian school students: 30 lessons from the night sky to the Big Bang, in Ukrainian and English, with practice and problems.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Astronomy theories",
+			"description": "Explore all 30 Astronomy theories across 16 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Astronomy theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Astronomy theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Astronomy practice",
+			"description": "Astronomy questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Astronomy climb",
+			"description": "Astronomy questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Astronomy World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Astronomy handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Astronomy learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Astronomy.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Astronomy profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/002-objects-and-distances-in-astronomy": {
+			"title": "Objects and distances in astronomy",
+			"description": "Astronomy studies celestial bodies and their systems: planets, stars, galaxies and the Universe as a whole. Distances among them are so great that kilometers are inconvenient. So a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/007-constellations-and-star-magnitudes": {
+			"title": "Constellations and star magnitudes",
+			"description": "The whole sky is divided into 88 constellations, areas with fixed boundaries that help us find objects. The brightness of a star as we see it is given by its apparent magnitude: th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/018-the-celestial-sphere-and-coordinates": {
+			"title": "The celestial sphere and coordinates",
+			"description": "The celestial sphere is an imaginary sphere of any radius with the observer at its center, onto which all objects in the sky are projected. Points and circles on it make it possibl",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/023-daily-motion-and-culmination-of-stars": {
+			"title": "Daily motion and culmination of stars",
+			"description": "Because the Earth rotates, the stars seem to move in circles around the celestial pole during a day. When a star crosses the celestial meridian at its highest point, this is its up",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/026-the-path-of-the-sun-and-the-ecliptic": {
+			"title": "The path of the Sun and the ecliptic",
+			"description": "Because the Earth moves around the Sun, the Sun seems to move among the stars and makes a full circle in a year. This yearly path on the celestial sphere is called the ecliptic. It",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/030-time-in-astronomy": {
+			"title": "Time in astronomy",
+			"description": "Astronomers measure time by the rotation of the Earth. A sidereal day, one turn relative to the stars, lasts 23 h 56 min 4 s, and a mean solar day lasts 24 h. Local time depends on",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/035-calendars": {
+			"title": "Calendars",
+			"description": "A calendar is a system for counting long periods of time based on repeating events in the sky. A solar calendar follows the change of seasons, a lunar one follows the phases of the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-motion-and-phases-of-the-moon": {
+			"title": "Motion and phases of the Moon",
+			"description": "The Moon is the natural satellite of the Earth. It does not shine by itself but reflects sunlight. The Sun always lights half of it, and as the Moon goes around the Earth we see di",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/042-solar-and-lunar-eclipses": {
+			"title": "Solar and lunar eclipses",
+			"description": "An eclipse happens when the Sun, the Earth and the Moon are almost on one line. In a solar eclipse the Moon covers the Sun and its shadow falls on the Earth: this is possible only ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/048-keplers-laws": {
+			"title": "Kepler's laws",
+			"description": "Johannes Kepler found three laws of planetary motion. A planet moves along an ellipse with the Sun at one focus. It moves faster near the Sun and slower far from it. The farther a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/050-masses-of-celestial-bodies": {
+			"title": "Masses of celestial bodies",
+			"description": "A celestial body cannot be put on scales, but its mass shows in the way it attracts other bodies. The larger the mass of a planet, the faster a satellite must move around it at the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/053-distances-and-sizes-parallax": {
+			"title": "Distances and sizes: parallax",
+			"description": "Parallax is the shift of an object against a distant background when the observer moves. Astronomers use the size of the Earth or of its orbit as the base and find distances from t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/071-telescopes-and-observatories": {
+			"title": "Telescopes and observatories",
+			"description": "A telescope collects far more light than the eye and lets us see faint objects and fine details. A refractor collects light with a lens, a reflector with a concave mirror, and a ra",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/077-radiation-and-spectra": {
+			"title": "Radiation and spectra",
+			"description": "Celestial bodies send us electromagnetic radiation of different wavelengths, from radio waves to gamma rays. The atmosphere lets only part of it reach the ground. When light is spl",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/083-structure-and-origin-of-the-solar-system": {
+			"title": "Structure and origin of the Solar System",
+			"description": "The Solar System is the Sun and everything held by its gravity: eight planets with their moons, dwarf planets, asteroids, comets, gas and dust. Four small rocky planets move closer",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/090-the-earth-the-moon-and-tides": {
+			"title": "The Earth, the Moon and tides",
+			"description": "The Earth is the third planet from the Sun, and the Moon is its only natural satellite. The Earth has air, liquid water and a magnetic field. The Moon has almost no atmosphere, and",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/093-terrestrial-planets": {
+			"title": "Terrestrial planets",
+			"description": "Mercury, Venus, the Earth and Mars are the terrestrial planets. They are small, rocky and dense, with a solid surface and few moons or none. Their conditions differ greatly. Mercur",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/097-giant-planets-and-their-moons": {
+			"title": "Giant planets and their moons",
+			"description": "Jupiter, Saturn, Uranus and Neptune are the giant planets. They are far larger and more massive than the Earth, have no solid surface, rotate quickly and have rings and many moons.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/105-dwarf-planets-and-small-bodies": {
+			"title": "Dwarf planets and small bodies",
+			"description": "Besides the planets, the Sun is orbited by dwarf planets, asteroids, comets and countless tiny bodies. Pluto has been a dwarf planet since 2006. Most asteroids move between Mars an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/114-structure-of-the-sun-and-its-energy": {
+			"title": "Structure of the Sun and its energy",
+			"description": "The Sun is a star, a huge ball of hot gas, mostly hydrogen and helium. In its core, at about 15 million degrees, hydrogen turns into helium. A small part of the mass becomes energy",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/118-solar-activity": {
+			"title": "Solar activity",
+			"description": "Solar activity is the whole set of changing events on the Sun: sunspots, flares and prominences. They are connected with its magnetic field. The number of spots rises and falls in ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/125-properties-of-stars": {
+			"title": "Properties of stars",
+			"description": "A star is a hot ball of gas that shines by its own light. Stars differ in color, temperature, size, mass and luminosity. The color shows the temperature of the surface: blue stars ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-the-hertzsprung-russell-diagram": {
+			"title": "The Hertzsprung-Russell diagram",
+			"description": "The Hertzsprung-Russell diagram is a graph on which every star is a point. Along the horizontal axis we mark the temperature or spectral class, along the vertical axis the luminosi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/141-birth-and-life-of-stars": {
+			"title": "Birth and life of stars",
+			"description": "Stars are born from huge cold clouds of gas and dust. Gravity compresses a part of a cloud, it heats up, and when hydrogen begins to turn into helium in its center, a star lights u",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/145-white-dwarfs-neutron-stars-and-black-holes": {
+			"title": "White dwarfs, neutron stars and black holes",
+			"description": "When a star has used up its fuel, a very dense remnant is left. Which one depends on the mass. A star like the Sun leaves a white dwarf about the size of the Earth. A massive star ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-our-galaxy": {
+			"title": "Our Galaxy",
+			"description": "The Galaxy is the huge system of stars, gas and dust that holds our Sun. It has a flat disk with spiral arms, a central bulge and a wide halo. The Sun lies in the disk, about 26 th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/164-types-of-galaxies-and-active-nuclei": {
+			"title": "Types of galaxies and active nuclei",
+			"description": "Galaxies are giant systems of stars, gas, dust and dark matter. By their shape Edwin Hubble divided them into elliptical, spiral and irregular ones. Our Galaxy and its large neighb",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/168-hubbles-law-and-the-expanding-universe": {
+			"title": "Hubble's law and the expanding Universe",
+			"description": "The lines in the spectra of distant galaxies are shifted toward the red end. This redshift shows that the galaxies are moving away from us. Hubble’s law says: the farther a galaxy ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/176-the-big-bang-and-the-evolution-of-the-universe": {
+			"title": "The Big Bang and the evolution of the Universe",
+			"description": "According to the Big Bang theory, about 13.8 billion years ago the Universe was extremely hot and dense, and since then it has been expanding and cooling. Three main kinds of evide",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/186-exoplanets-and-the-search-for-life": {
+			"title": "Exoplanets and the search for life",
+			"description": "Exoplanets are planets that orbit other stars. They are hard to see directly, so they are mostly found by their effect on the star: a slight dimming when the planet passes in front",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

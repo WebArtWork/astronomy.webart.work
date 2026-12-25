@@ -1,0 +1,52 @@
+{
+	"n": 71,
+	"slug": "071-telescopes-and-observatories",
+	"title": {
+		"en": "Telescopes and observatories",
+		"ua": "Телескопи та обсерваторії"
+	},
+	"short": {
+		"en": "A telescope collects far more light than the eye and lets us see faint objects and fine details. A refractor collects light with a lens, a reflector with a concave mirror, and a radio telescope collects radio waves with an antenna. The magnification equals the focal length of the objective divided by that of the eyepiece: for example, 1000 mm and 20 mm give 50 times. Telescopes work both on the ground and in space.",
+		"ua": "Телескоп збирає набагато більше світла, ніж око, і дає змогу бачити слабкі об’єкти та дрібні деталі. Рефрактор збирає світло лінзою, рефлектор увігнутим дзеркалом, а радіотелескоп приймає радіохвилі антеною. Збільшення дорівнює фокусній відстані об’єктива, поділеній на фокусну відстань окуляра: наприклад, 1000 мм і 20 мм дають 50 разів. Телескопи працюють і на Землі, і в космосі."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Most of what we know about the Universe comes from radiation that telescopes collect. In 1609 Galileo Galilei turned a small telescope to the sky and saw the moons of Jupiter and mountains on the Moon. About sixty years later Isaac Newton built a working reflecting telescope.",
+			"rules": "The objective, a large lens or mirror, gathers light from a distant object and forms its image. The observer examines this image through the eyepiece, a small lens with a short focal length; today a camera or another instrument usually takes its place. The larger the diameter of the objective, the more light is collected and the finer the details that can be told apart. A radio telescope works on the same principle: a metal dish or a system of antennas collects radio waves, and a receiver turns them into a signal. So a telescope has three tasks: to collect as much light as possible, to separate details that are close together and to enlarge the angle at which we see the object.",
+			"method": "Refractor: the objective is a lens. Reflector: the objective is a concave mirror. Magnification in words: the focal length of the objective divided by the focal length of the eyepiece; in one line: Γ = F / f. Light gathering compared with the eye: the diameter of the objective divided by the diameter of the pupil, squared: (D / d)². Large modern optical telescopes are reflectors: a mirror can be supported from behind, while a huge lens sags under its own weight and gives colored edges. Observatories are built high in the mountains, where the air is clear, dry and calm, far from city lights. The Main Astronomical Observatory of the National Academy of Sciences of Ukraine is in Kyiv, in Holosiiv. The large radio telescope UTR-2 was built in Kharkiv region.",
+			"example": "In a magnification problem, first write both focal lengths in the same units, then divide the objective’s by the eyepiece’s. To find an unknown focal length, rearrange the formula: f = F / Γ or F = Γ · f. In a light problem, divide the diameters and square the result. Do not confuse the two: magnification depends on focal lengths, the amount of light depends on diameter.",
+			"mistakes": "Problem 1: the focal length of the objective is 1200 mm, of the eyepiece 20 mm. Find the magnification. Γ = 1200 / 20 = 60. Problem 2: how many times more light does a telescope with a 120 mm objective collect than an eye with a pupil of 6 mm? First 120 / 6 = 20, then 20² = 400 times. Try it: F = 750 mm, f = 10 mm. What is the magnification? (Answer: 75.) Never point a telescope at the Sun without a special filter over the objective: the focused light can blind you at once.",
+			"practice": "Greater magnification does not always show more: the image becomes dim and blurred, limited by the diameter and by the moving air. The atmosphere absorbs much of the radiation, so ultraviolet and X-ray telescopes are launched into space. Space telescopes such as Hubble (launched in 1990) and James Webb (launched in 2021, mainly infrared) are not disturbed by clouds and air. Radio telescopes can work by day and through clouds. Common mistakes: multiplying the focal lengths instead of dividing; thinking that a longer eyepiece gives a larger magnification; comparing the diameters without squaring.",
+			"related": "Radiation and spectra (#77); Objects and distances in astronomy (#2); Our Galaxy (#154)"
+		},
+		"ua": {
+			"idea": "Більшість відомостей про Всесвіт ми отримуємо з випромінювання, яке збирають телескопи. У 1609 році Галілео Галілей спрямував невелику зорову трубу в небо й побачив супутники Юпітера та гори на Місяці. Приблизно через шістдесят років Ісаак Ньютон побудував діючий телескоп-рефлектор.",
+			"rules": "Об’єктив, велика лінза або дзеркало, збирає світло від далекого об’єкта й створює його зображення. Спостерігач розглядає це зображення в окуляр, невелику лінзу з малою фокусною відстанню; нині замість нього зазвичай стоїть камера чи інший прилад. Що більший діаметр об’єктива, то більше світла він збирає й то дрібніші деталі можна розрізнити. Радіотелескоп працює за тим самим принципом: металева чаша або система антен збирає радіохвилі, а приймач перетворює їх на сигнал. Отже, телескоп має три завдання: зібрати якомога більше світла, розрізнити близькі одна до одної деталі та збільшити кут, під яким ми бачимо об’єкт.",
+			"method": "Рефрактор: об’єктивом є лінза. Рефлектор: об’єктивом є увігнуте дзеркало. Збільшення словами: фокусну відстань об’єктива поділити на фокусну відстань окуляра; одним рядком: Γ = F / f. Світлосила порівняно з оком: діаметр об’єктива поділити на діаметр зіниці й піднести до квадрата: (D / d)². Великі сучасні оптичні телескопи є рефлекторами: дзеркало можна підтримувати ззаду, а величезна лінза прогинається від власної ваги й дає кольорові облямівки. Обсерваторії будують високо в горах, де повітря чисте, сухе й спокійне, подалі від міського освітлення. Головна астрономічна обсерваторія НАН України розташована в Києві, у Голосієві. Великий радіотелескоп УТР-2 збудували на Харківщині.",
+			"example": "У задачі на збільшення спочатку запишіть обидві фокусні відстані в однакових одиницях, а потім поділіть відстань об’єктива на відстань окуляра. Щоб знайти невідому фокусну відстань, перетворіть формулу: f = F / Γ або F = Γ · f. У задачі про кількість світла поділіть діаметри й піднесіть результат до квадрата. Не плутайте: збільшення залежить від фокусних відстаней, а кількість світла від діаметра.",
+			"mistakes": "Задача 1: фокусна відстань об’єктива 1200 мм, окуляра 20 мм. Визначте збільшення. Γ = 1200 / 20 = 60. Задача 2: у скільки разів більше світла збирає телескоп з об’єктивом 120 мм, ніж око із зіницею 6 мм? Спочатку 120 / 6 = 20, потім 20² = 400 разів. Спробуйте самі: F = 750 мм, f = 10 мм. Яке збільшення? (Відповідь: 75.) Ніколи не наводьте телескоп на Сонце без спеціального фільтра перед об’єктивом: сфокусоване світло може миттєво засліпити.",
+			"practice": "Більше збільшення не завжди показує більше: зображення стає тьмяним і розмитим, бо його обмежують діаметр і рух повітря. Атмосфера поглинає значну частину випромінювання, тому ультрафіолетові та рентгенівські телескопи запускають у космос. Космічним телескопам, як-от «Габбл» (запущений у 1990 році) та «Джеймс Вебб» (запущений у 2021 році, переважно інфрачервоний), не заважають хмари й повітря. Радіотелескопи можуть працювати вдень і крізь хмари. Типові помилки: перемножати фокусні відстані замість ділити; думати, що довгофокусний окуляр дає більше збільшення; порівнювати діаметри без піднесення до квадрата.",
+			"related": "Випромінювання та спектри (#77); Об'єкти астрономії та одиниці відстані (#2); Наша Галактика (#154)"
+		}
+	}
+}

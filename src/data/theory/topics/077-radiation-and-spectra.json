@@ -1,0 +1,52 @@
+{
+	"n": 77,
+	"slug": "077-radiation-and-spectra",
+	"title": {
+		"en": "Radiation and spectra",
+		"ua": "Випромінювання та спектри"
+	},
+	"short": {
+		"en": "Celestial bodies send us electromagnetic radiation of different wavelengths, from radio waves to gamma rays. The atmosphere lets only part of it reach the ground. When light is split into a spectrum, lines appear that tell what a body consists of, how hot it is and how it moves. For example, if the lines of a star are shifted to the red end, the star is moving away from us.",
+		"ua": "Небесні тіла надсилають нам електромагнітне випромінювання з різними довжинами хвиль, від радіохвиль до гамма-променів. Атмосфера пропускає до поверхні лише частину з нього. Коли світло розкладають у спектр, з’являються лінії, за якими дізнаються, з чого складається тіло, наскільки воно гаряче та як рухається. Наприклад, якщо лінії зорі зміщені до червоного краю, зоря віддаляється від нас."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We cannot take a sample from a star, but its light carries much information. In the early 19th century Joseph Fraunhofer studied many dark lines in the spectrum of the Sun, and around 1860 Gustav Kirchhoff and Robert Bunsen explained that lines belong to particular chemical elements. Helium was first noticed in the solar spectrum in 1868 and only later found on the Earth.",
+			"rules": "Visible light is only a narrow part of electromagnetic radiation. A prism or a diffraction grating spreads radiation by wavelength into a spectrum. Atoms of each element emit and absorb only certain wavelengths, so each element leaves its own set of lines. A hot dense body gives a continuous spectrum. A hot rarefied gas gives separate bright lines. If light with a continuous spectrum passes through a cooler gas, dark absorption lines appear. That is how the spectra of most stars look.",
+			"method": "Ranges from the longest wavelength to the shortest: radio waves, infrared, visible light, ultraviolet, X-rays, gamma rays. Visible light has wavelengths of roughly 400 to 750 nanometers, from violet to red; textbooks give slightly different limits. Transparency windows are the ranges that the atmosphere lets through: mainly the optical window (visible light with its nearest neighbors) and the radio window. There are also some narrow infrared windows. Ozone absorbs most ultraviolet; water vapor and carbon dioxide absorb much infrared; X-rays and gamma rays do not reach the ground. Astronomers also register neutrinos and gravitational waves.",
+			"example": "To read a spectrum, ask three questions. Which lines are there? This gives the chemical composition. Where is the radiation strongest? This shows the temperature: hotter stars look bluish, cooler ones reddish. Are the lines shifted? A shift to the violet end means the source is approaching, to the red end that it is moving away. The speed along the line of sight is found from v = c · Δλ / λ, where c is the speed of light, λ the usual wavelength of the line and Δλ its shift. By comparing the set of lines of a star with lines obtained in a laboratory, you find which elements it contains.",
+			"mistakes": "A line with a usual wavelength of 500 nm is observed in the spectrum of a star at 500.5 nm. How does the star move, and at what speed? Take c = 300,000 km/s. The wavelength has grown, so the line moved toward the red end and the star is receding. Δλ = 500.5 - 500 = 0.5 nm. v = 300,000 × 0.5 / 500 = 300 km/s. Try it: the same line is observed at 499.5 nm. What does it mean? (Answer: the star is approaching at 300 km/s.) Never look at the Sun through any instrument without a special filter.",
+			"practice": "The Doppler shift shows only the motion toward or away from the observer, not across the line of sight. The formula works when the speed is much smaller than the speed of light. Some dark lines are added by the Earth’s atmosphere. Common mistakes: thinking that dark lines mean an element is absent, although they show it is present; believing that red stars are the hottest; mixing up the order of ultraviolet and infrared; saying that all radiation from space reaches the ground.",
+			"related": "Telescopes and observatories (#71); Properties of stars (#125); Hubble's law and the expanding Universe (#168)"
+		},
+		"ua": {
+			"idea": "Ми не можемо взяти пробу речовини із зорі, але її світло несе багато відомостей. На початку XIX століття Йозеф Фраунгофер вивчив багато темних ліній у спектрі Сонця, а близько 1860 року Густав Кірхгоф і Роберт Бунзен пояснили, що лінії належать певним хімічним елементам. Гелій спочатку помітили в сонячному спектрі в 1868 році й лише згодом знайшли на Землі.",
+			"rules": "Видиме світло становить лише вузьку частину електромагнітного випромінювання. Призма або дифракційна ґратка розкладає випромінювання за довжинами хвиль у спектр. Атоми кожного елемента випромінюють і поглинають лише певні довжини хвиль, тому кожен елемент залишає свій набір ліній. Гаряче густе тіло дає суцільний спектр. Гарячий розріджений газ дає окремі яскраві лінії. Якщо світло із суцільним спектром проходить крізь холодніший газ, з’являються темні лінії поглинання. Так виглядають спектри більшості зір.",
+			"method": "Діапазони від найдовших хвиль до найкоротших: радіохвилі, інфрачервоне, видиме світло, ультрафіолетове, рентгенівське, гамма-випромінювання. Видиме світло має довжини хвиль приблизно від 400 до 750 нанометрів, від фіолетового до червоного; у підручниках межі дещо різняться. Вікна прозорості означають ділянки, які пропускає атмосфера: головно оптичне вікно (видиме світло з найближчими сусідами) та радіовікно. Є ще кілька вузьких інфрачервоних вікон. Озон поглинає більшість ультрафіолету; водяна пара й вуглекислий газ поглинають значну частину інфрачервоного; рентгенівські та гамма-промені поверхні не досягають. Астрономи реєструють також нейтрино та гравітаційні хвилі.",
+			"example": "Щоб «прочитати» спектр, поставте три запитання. Які лінії в ньому є? Це дає хімічний склад. Де випромінювання найсильніше? Це показує температуру: гарячіші зорі мають блакитний відтінок, холодніші червонуватий. Чи зміщені лінії? Зміщення до фіолетового краю означає, що джерело наближається, до червоного, що віддаляється. Швидкість уздовж променя зору знаходять за формулою v = c · Δλ / λ, де c є швидкістю світла, λ звичайною довжиною хвилі лінії, а Δλ її зсувом. Порівнюючи набір ліній зорі з лініями, отриманими в лабораторії, ви визначаєте, які елементи в ній є.",
+			"mistakes": "Лінію зі звичайною довжиною хвилі 500 нм спостерігають у спектрі зорі на 500,5 нм. Як рухається зоря і з якою швидкістю? Візьміть c = 300 000 км/с. Довжина хвилі збільшилася, тож лінія змістилася до червоного краю і зоря віддаляється. Δλ = 500,5 - 500 = 0,5 нм. v = 300 000 × 0,5 / 500 = 300 км/с. Спробуйте самі: ту саму лінію спостерігають на 499,5 нм. Що це означає? (Відповідь: зоря наближається зі швидкістю 300 км/с.) Ніколи не дивіться на Сонце в жоден прилад без спеціального фільтра.",
+			"practice": "Зсув Доплера показує лише рух до спостерігача або від нього, а не впоперек променя зору. Формула придатна, коли швидкість набагато менша за швидкість світла. Деякі темні лінії додає атмосфера Землі. Типові помилки: вважати, що темні лінії означають відсутність елемента, хоча вони свідчать про його наявність; думати, що червоні зорі найгарячіші; плутати місця ультрафіолетового та інфрачервоного; стверджувати, що до поверхні доходить усе випромінювання з космосу.",
+			"related": "Телескопи та обсерваторії (#71); Характеристики зір (#125); Закон Габбла та розширення Всесвіту (#168)"
+		}
+	}
+}

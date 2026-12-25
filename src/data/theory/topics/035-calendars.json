@@ -1,0 +1,52 @@
+{
+	"n": 35,
+	"slug": "035-calendars",
+	"title": {
+		"en": "Calendars",
+		"ua": "Календарі"
+	},
+	"short": {
+		"en": "A calendar is a system for counting long periods of time based on repeating events in the sky. A solar calendar follows the change of seasons, a lunar one follows the phases of the Moon, and a lunisolar one combines both. Today most countries use the solar Gregorian calendar. For example, it makes 2024 and 2000 leap years, but not 1900 or 2100.",
+		"ua": "Календарем називають систему лічби тривалих проміжків часу, що спирається на повторювані небесні явища. Сонячний календар узгоджений зі зміною пір року, місячний стежить за фазами Місяця, а місячно-сонячний поєднує обидва підходи. Нині більшість країн користується сонячним григоріанським календарем. Наприклад, у ньому 2024 і 2000 роки високосні, а 1900 і 2100 ні."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "People needed to know in advance when to sow, to harvest and to celebrate. The difficulty is that a year and a month do not contain a whole number of days. Julius Caesar introduced the Julian calendar, which began to work in 45 BC, and in 1582 Pope Gregory XIII reformed it, because the date of the spring equinox had moved noticeably earlier.",
+			"rules": "A solar calendar is based on the tropical year, the time between two passages of the Sun through the vernal equinox point, about 365.2422 days. A calendar year can only have a whole number of days, so extra days are added from time to time: such a year with 366 days is called a leap year. A lunar calendar is based on the synodic month, the period of the phases of the Moon, about 29.53 days. Twelve such months give about 354 days, which is about 11 days less than a solar year. A lunisolar calendar keeps months by the Moon and from time to time adds a thirteenth month to stay close to the seasons.",
+			"method": "The Islamic calendar is lunar, so its holidays move through all the seasons. The Jewish and the traditional Chinese calendars are lunisolar. In the Julian calendar every fourth year is a leap year, so the average year is 365.25 days. It gains one extra day against the Sun in about 128 years. In the Gregorian calendar a year divisible by 4 is a leap year, but a year ending in two zeros is a leap year only if it is divisible by 400. So 400 years contain 97 leap years, and the average year is 365.2425 days. The error of one day builds up only in about three thousand years. In 1582 the day after October 4 was October 15. Ukraine adopted the Gregorian calendar as the civil one in 1918. From 1900 to 2100 the Julian calendar is 13 days behind the Gregorian one.",
+			"example": "To check a year, first divide it by 4. If it is not divisible, it is an ordinary year. If the year ends in two zeros, divide it by 400. To count leap years in an interval, count all years divisible by 4 and remove the centuries that are not divisible by 400. To compare calendars, look at what each one follows: the Sun, the Moon or both.",
+			"mistakes": "Problem 1: which of the years 1900, 2000, 2024 and 2100 are leap years in the Gregorian calendar? 2024 is divisible by 4 and does not end in two zeros, so it is a leap year. 2000 is divisible by 400, so it is a leap year too. 1900 and 2100 are centuries not divisible by 400, so they are ordinary years. Problem 2: how many days are there in 400 Gregorian years? 400 × 365 + 97 = 146097 days. Try it: how many days are there in 400 Julian years? (Answer: 146100.)",
+			"practice": "No calendar with whole days matches the sky exactly, so even the Gregorian one has a small error. The difference between the Julian and Gregorian calendars is not constant: it grows by 3 days every 400 years. Common mistakes: thinking that every fourth year is always a leap year; calling every calendar with months lunar, although the months of the Gregorian calendar do not follow the phases of the Moon.",
+			"related": "Time in astronomy (#30); Motion and phases of the Moon (#40); The path of the Sun and the ecliptic (#26)"
+		},
+		"ua": {
+			"idea": "Людям треба було заздалегідь знати, коли сіяти, збирати врожай і святкувати. Складність у тому, що ні рік, ні місяць не містять цілого числа діб. Юлій Цезар запровадив юліанський календар, який почав діяти 45 року до н. е., а 1582 року папа Григорій XIII його реформував, бо дата весняного рівнодення помітно змістилася на раніші числа.",
+			"rules": "В основі сонячного календаря лежить тропічний рік, тобто проміжок між двома проходженнями Сонця через точку весняного рівнодення, близько 365,2422 доби. Календарний рік може мати лише цілу кількість днів, тому час від часу додають зайвий день: такий рік із 366 днями називають високосним. В основі місячного календаря лежить синодичний місяць, період зміни фаз Місяця, близько 29,53 доби. Дванадцять таких місяців дають близько 354 діб, тобто приблизно на 11 діб менше за сонячний рік. Місячно-сонячний календар веде місяці за Місяцем, а щоб не відірватися від пір року, іноді додає тринадцятий місяць.",
+			"method": "Мусульманський календар місячний, тому його свята переміщуються по всіх порах року. Єврейський і традиційний китайський календарі місячно-сонячні. У юліанському календарі кожен четвертий рік високосний, тому середня тривалість року 365,25 доби. Зайва доба відносно Сонця набігає в ньому приблизно за 128 років. У григоріанському календарі рік, номер якого ділиться на 4, високосний, але рік, що закінчується двома нулями, високосний лише тоді, коли ділиться на 400. Тому в 400 роках є 97 високосних, а середній рік триває 365,2425 доби. Похибка в одну добу набігає лише приблизно за три тисячі років. 1582 року після 4 жовтня настало 15 жовтня. В Україні григоріанський календар став цивільним 1918 року. З 1900 до 2100 року юліанський календар відстає від григоріанського на 13 днів.",
+			"example": "Щоб перевірити рік, спершу поділіть його номер на 4. Якщо він не ділиться, рік звичайний. Якщо номер закінчується двома нулями, ділимо на 400. Щоб порахувати високосні роки на проміжку, порахуйте всі роки, кратні 4, і відкиньте роки століть, які не діляться на 400. Порівнюючи календарі, дивіться, з чим узгоджений кожен: із Сонцем, із Місяцем чи з обома.",
+			"mistakes": "Задача 1: які з років 1900, 2000, 2024 і 2100 високосні за григоріанським календарем? 2024 ділиться на 4 і не закінчується двома нулями, отже він високосний. 2000 ділиться на 400, тому теж високосний. 1900 і 2100 закінчують століття й не діляться на 400, тому вони звичайні. Задача 2: скільки днів у 400 григоріанських роках? 400 × 365 + 97 = 146097 днів. Спробуйте самі: скільки днів у 400 юліанських роках? (Відповідь: 146100.)",
+			"practice": "Жоден календар із цілими днями не збігається з небом абсолютно точно, тому навіть григоріанський має невелику похибку. Різниця між юліанським і григоріанським календарями не стала: кожні 400 років вона зростає на 3 дні. Типові помилки: вважати, що кожен четвертий рік завжди високосний; називати місячним кожен календар із місяцями, хоча місяці григоріанського календаря не узгоджені з фазами Місяця.",
+			"related": "Час в астрономії (#30); Рух і фази Місяця (#40); Видимий рух Сонця та екліптика (#26)"
+		}
+	}
+}

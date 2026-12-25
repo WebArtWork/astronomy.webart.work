@@ -1,0 +1,52 @@
+{
+	"n": 18,
+	"slug": "018-the-celestial-sphere-and-coordinates",
+	"title": {
+		"en": "The celestial sphere and coordinates",
+		"ua": "Небесна сфера та небесні координати"
+	},
+	"short": {
+		"en": "The celestial sphere is an imaginary sphere of any radius with the observer at its center, onto which all objects in the sky are projected. Points and circles on it make it possible to give the position of a star by two angles. For example, in the horizontal system these are the height above the horizon and the azimuth, and in the equatorial system the declination and the right ascension. The distances to the objects are ignored here: only the direction matters.",
+		"ua": "Небесною сферою називають уявну сферу довільного радіуса з центром у місці спостерігача, на яку проєктують усі світила. Точки й кола на ній дають змогу задати положення зорі двома кутами. Наприклад, у горизонтальній системі це висота над горизонтом та азимут, а в екваторіальній схилення та пряме піднесення. Відстані до світил при цьому не враховують, важливий лише напрямок."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "To point a telescope or to tell another person where to look, we need numbers, not words like \"over there\". Astronomers have long recorded positions of stars: in the 2nd century BC Hipparchus compiled a star catalog with coordinates. The same ideas are used in navigation and in telescope control: a computer points the tube by the coordinates of a star.",
+			"rules": "We cannot see how far away a star is, so it is enough to give the direction to it. All directions are placed on one imaginary sphere. A plumb line through the observer points up to the zenith and down to the nadir. The plane at right angles to it gives the mathematical horizon. The sphere seems to turn around the celestial axis, which is parallel to the axis of the Earth. This axis crosses the sphere at the north and south celestial poles. The radius of the sphere may be anything, because the angles between directions do not depend on it. Distances on the sphere are measured in degrees, not in kilometers.",
+			"method": "The celestial equator is the great circle whose plane is at right angles to the celestial axis. The celestial meridian is the great circle through the zenith and the celestial poles; it crosses the horizon at the points of north and south. Horizontal coordinates: height h, from -90° to +90°, and azimuth A, measured along the horizon. In astronomy azimuth is usually counted from the south toward the west, while in geography it is counted from the north. Equatorial coordinates: declination δ, from -90° to +90° from the celestial equator, and right ascension α, measured along the equator eastward from the vernal equinox point, usually in hours from 0 to 24. One hour equals 15°. A great circle is where a plane through the center crosses the sphere. The points of east and west lie on the horizon halfway between the points of north and south. The north celestial pole is now close to Polaris.",
+			"example": "First decide which system the task uses. If it mentions the horizon or the zenith, the coordinates are horizontal. If it mentions the celestial equator or a star catalog, they are equatorial. The sign of the declination shows the hemisphere of the sky: plus for the northern, minus for the southern. To turn right ascension from hours into degrees, multiply the hours by 15. Imagine that you face south: then east is on your left, west on your right and the zenith straight overhead. The celestial meridian runs from top to bottom in front of you and divides the sky into an eastern and a western half.",
+			"mistakes": "Task: a star has right ascension 6 h and declination -17°. In which hemisphere of the sky is it, and what is its right ascension in degrees? The declination is negative, so the star is in the southern celestial hemisphere, 17° from the celestial equator. Right ascension: 6 × 15° = 90°. Try it: how many degrees is a right ascension of 4 h? (Answer: 60°.) If the declination were +17°, the star would be in the northern half of the sky, just as far from the equator.",
+			"practice": "Horizontal coordinates of a star change during the day and differ for observers in different places. Equatorial coordinates almost do not change during a day, so they are used in catalogs. Over many years they shift slowly. Common mistakes: confusing the celestial equator with the horizon; confusing the zenith with the north celestial pole, which coincide only at the North Pole of the Earth; taking hours of right ascension for the time on a clock.",
+			"related": "Daily motion and culmination of stars (#23); The path of the Sun and the ecliptic (#26); Constellations and star magnitudes (#7)"
+		},
+		"ua": {
+			"idea": "Щоб навести телескоп або пояснити іншій людині, куди дивитися, потрібні числа, а не слова на зразок «он там». Астрономи здавна записували положення зір: у II столітті до н. е. Гіппарх склав зоряний каталог із координатами. Ті самі ідеї використовують у навігації та під час керування телескопами: комп’ютер наводить трубу за координатами зорі.",
+			"rules": "Відстань до зорі на око не видно, тому достатньо задати напрямок на неї. Усі напрямки розміщують на одній уявній сфері. Прямовисна лінія через спостерігача вказує вгору на зеніт і вниз на надир. Площина, перпендикулярна до неї, задає математичний горизонт. Сфера ніби обертається навколо осі світу, паралельної до осі Землі. Ця вісь перетинає сферу в Північному та Південному полюсах світу. Радіус сфери можна взяти будь-яким, бо кутові відстані між напрямками від нього не залежать. Відстані на сфері вимірюють у градусах, а не в кілометрах.",
+			"method": "Небесний екватор є великим колом, площина якого перпендикулярна до осі світу. Небесний меридіан є великим колом, що проходить через зеніт і полюси світу; горизонт він перетинає в точках півночі та півдня. Горизонтальні координати: висота h від -90° до +90° та азимут A, який вимірюють уздовж горизонту. В астрономії азимут зазвичай відлічують від точки півдня в бік заходу, а в географії від півночі. Екваторіальні координати: схилення δ від -90° до +90° від небесного екватора та пряме піднесення α, яке відлічують уздовж екватора на схід від точки весняного рівнодення, здебільшого в годинах від 0 до 24. Одна година дорівнює 15°. Великим колом називають перетин сфери площиною, що проходить через її центр. Точки сходу та заходу лежать на горизонті посередині між точками півночі й півдня. Північний полюс світу тепер міститься поблизу Полярної зорі.",
+			"example": "Спочатку з’ясуйте, якою системою користується завдання. Якщо згадано горизонт чи зеніт, координати горизонтальні. Якщо небесний екватор або зоряний каталог, вони екваторіальні. Знак схилення показує півкулю неба: плюс означає північну, мінус південну. Щоб перевести пряме піднесення з годин у градуси, помножте години на 15. Уявіть, що ви стоїте обличчям на південь: тоді схід ліворуч, захід праворуч, а зеніт просто над головою. Коло небесного меридіана проходить перед вами згори донизу й ділить небо на східну та західну половини.",
+			"mistakes": "Завдання: зоря має пряме піднесення 6 год і схилення -17°. У якій півкулі неба вона міститься та чому дорівнює її пряме піднесення в градусах? Схилення від’ємне, отже зоря в південній півкулі неба, за 17° від небесного екватора. Пряме піднесення: 6 × 15° = 90°. Спробуйте самі: скільки градусів становить пряме піднесення 4 год? (Відповідь: 60°.) Якби схилення було +17°, зоря лежала б у північній півкулі неба так само далеко від екватора.",
+			"practice": "Горизонтальні координати зорі протягом доби змінюються й різні для спостерігачів у різних місцях. Екваторіальні координати за добу майже не змінюються, тому їх записують у каталоги. За багато років вони поволі зміщуються. Типові помилки: плутати небесний екватор з горизонтом; плутати зеніт із Північним полюсом світу, які збігаються лише на Північному полюсі Землі; сприймати години прямого піднесення як час на годиннику.",
+			"related": "Добовий рух світил і кульмінація (#23); Видимий рух Сонця та екліптика (#26); Сузір'я та зоряні величини (#7)"
+		}
+	}
+}

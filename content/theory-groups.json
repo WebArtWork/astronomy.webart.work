@@ -1,0 +1,114 @@
+[
+	{
+		"id": "astronomy-as-a-science",
+		"label": "Astronomy as a science",
+		"labelUa": "Астрономія як наука",
+		"from": 1,
+		"to": 6
+	},
+	{
+		"id": "the-starry-sky",
+		"label": "The starry sky",
+		"labelUa": "Зоряне небо",
+		"from": 7,
+		"to": 16
+	},
+	{
+		"id": "the-celestial-sphere",
+		"label": "The celestial sphere",
+		"labelUa": "Небесна сфера та рух світил",
+		"from": 17,
+		"to": 28
+	},
+	{
+		"id": "time-and-the-calendar",
+		"label": "Time and the calendar",
+		"labelUa": "Час і календар",
+		"from": 29,
+		"to": 38
+	},
+	{
+		"id": "motion-in-the-solar-system",
+		"label": "Motion in the Solar System",
+		"labelUa": "Закони руху небесних тіл",
+		"from": 39,
+		"to": 56
+	},
+	{
+		"id": "telescopes-and-methods",
+		"label": "Telescopes and methods",
+		"labelUa": "Телескопи та методи досліджень",
+		"from": 67,
+		"to": 82
+	},
+	{
+		"id": "the-solar-system-as-a-whole",
+		"label": "The Solar System as a whole",
+		"labelUa": "Будова й походження Сонячної системи",
+		"from": 83,
+		"to": 88
+	},
+	{
+		"id": "planets-and-their-moons",
+		"label": "Planets and their moons",
+		"labelUa": "Планети та їхні супутники",
+		"from": 89,
+		"to": 104
+	},
+	{
+		"id": "small-bodies",
+		"label": "Small bodies",
+		"labelUa": "Малі тіла Сонячної системи",
+		"from": 105,
+		"to": 112
+	},
+	{
+		"id": "the-sun",
+		"label": "The Sun",
+		"labelUa": "Сонце",
+		"from": 113,
+		"to": 122
+	},
+	{
+		"id": "stars",
+		"label": "Stars",
+		"labelUa": "Зорі",
+		"from": 123,
+		"to": 140
+	},
+	{
+		"id": "life-and-death-of-stars",
+		"label": "Life and death of stars",
+		"labelUa": "Еволюція зір",
+		"from": 141,
+		"to": 152
+	},
+	{
+		"id": "our-galaxy",
+		"label": "Our Galaxy",
+		"labelUa": "Наша Галактика",
+		"from": 153,
+		"to": 162
+	},
+	{
+		"id": "galaxies",
+		"label": "Galaxies",
+		"labelUa": "Світ галактик",
+		"from": 163,
+		"to": 174
+	},
+	{
+		"id": "cosmology",
+		"label": "Cosmology",
+		"labelUa": "Будова й еволюція Всесвіту",
+		"from": 175,
+		"to": 184
+	},
+	{
+		"id": "life-in-the-universe",
+		"label": "Life in the Universe",
+		"labelUa": "Життя у Всесвіті",
+		"from": 185,
+		"to": 190
+	}
+]

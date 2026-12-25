@@ -1,0 +1,52 @@
+{
+	"n": 105,
+	"slug": "105-dwarf-planets-and-small-bodies",
+	"title": {
+		"en": "Dwarf planets and small bodies",
+		"ua": "Карликові планети й малі тіла"
+	},
+	"short": {
+		"en": "Besides the planets, the Sun is orbited by dwarf planets, asteroids, comets and countless tiny bodies. Pluto has been a dwarf planet since 2006. Most asteroids move between Mars and Jupiter. A comet grows a tail when it comes near the Sun. A small body in space is a meteoroid, its flash of light in the air is a meteor, and a piece that reaches the ground is a meteorite.",
+		"ua": "Крім планет, навколо Сонця рухаються карликові планети, астероїди, комети та безліч дрібних тіл. Плутон з 2006 року вважають карликовою планетою. Більшість астероїдів рухається між Марсом і Юпітером. Комета відрощує хвіст, коли наближається до Сонця. Мале тіло в космосі називають метеороїдом, спалах світла від нього в повітрі метеором, а уламок, що долетів до землі, метеоритом."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Small bodies keep material left from the birth of the Solar System, and some of them can hit the Earth. In 1969 the Kyiv astronomers Klym Churyumov and Svitlana Herasymenko discovered a comet that now bears their names. In 2014 the Rosetta mission reached it, and its Philae lander touched down on the nucleus.",
+			"rules": "In 2006 the International Astronomical Union defined the terms. A planet orbits the Sun, is nearly round because of its own gravity and has cleared the neighborhood of its orbit of other bodies. A dwarf planet meets the first two conditions, but not the third, and it is not a moon. That is why Pluto, which moves among many similar icy bodies, is a dwarf planet.",
+			"method": "Dwarf planets include Ceres (in the asteroid belt), Pluto, Eris, Haumea and Makemake. Asteroids are small bodies of rock or metal, mostly in the main belt between Mars and Jupiter; together their mass is much less than that of the Moon. The Kuiper belt is a region of icy bodies beyond Neptune. A comet has a nucleus of ice and dust. Near the Sun the ice turns into gas and forms a coma (a cloud around the nucleus) and a tail that points away from the Sun. Halley’s Comet returns about every 76 years and was last seen in 1986. Astronomers think that long-period comets come from the distant Oort cloud, which has not been observed directly. Meteorites are stony, iron or stony-iron. A meteor shower occurs when the Earth crosses a stream of particles, often left by a comet: the Perseids are seen in August.",
+			"example": "To classify a body, ask questions in turn. Is it a moon of a planet? If not, is it round because of its own gravity? Has it cleared its orbit? For the three similar words, look at the place: in space it is a meteoroid, a streak of light in the sky is a meteor, a stone found on the ground is a meteorite. For a comet tail, draw the Sun first: the tail is directed away from it, also when the comet is already flying away.",
+			"mistakes": "Task: a boy saw a bright streak in the night sky, and in the morning a neighbor found a heavy dark stone that had fallen. Name the streak and the stone. Step 1: the streak is light in the atmosphere, so it is a meteor. Step 2: the stone reached the ground, so it is a meteorite. Step 3: before entering the atmosphere it was a meteoroid. Answer: a meteor and a meteorite. Try it: a comet is leaving the Sun. Does its tail go ahead of the nucleus or behind it? (Answer: ahead, away from the Sun.)",
+			"practice": "The asteroid danger is real but large impacts are very rare. In 1908 a body exploded over the Tunguska River and felled a forest; in 2013 an object about 20 m across exploded over Chelyabinsk. A very large impact about 66 million years ago is linked with the death of the dinosaurs. Scientists search the sky for dangerous objects, and in 2022 the DART mission changed the orbit of a small asteroid moon by hitting it. Common mistakes: calling a meteor a falling star, although no star falls; thinking the asteroid belt is so crowded that a spacecraft cannot pass; thinking the comet tail always trails behind.",
+			"related": "Structure and origin of the Solar System (#83); Giant planets and their moons (#97); Terrestrial planets (#93)"
+		},
+		"ua": {
+			"idea": "Малі тіла зберігають речовину, що залишилася від народження Сонячної системи, а деякі з них можуть зіткнутися із Землею. У 1969 році київські астрономи Клим Чурюмов і Світлана Герасименко відкрили комету, яка тепер носить їхні імена. У 2014 році до неї долетіла місія «Розетта», а її посадковий апарат «Філи» сів на ядро.",
+			"rules": "У 2006 році Міжнародний астрономічний союз визначив ці поняття. Планета обертається навколо Сонця, має майже кулясту форму завдяки власному тяжінню та розчистила околиці своєї орбіти від інших тіл. Карликова планета відповідає двом першим умовам, але не третій, і не є супутником. Саме тому Плутон, який рухається серед багатьох схожих крижаних тіл, є карликовою планетою.",
+			"method": "До карликових планет належать Церера (в поясі астероїдів), Плутон, Ерида, Гаумеа та Макемаке. Астероїди є малими тілами з каменю або металу, переважно в головному поясі між Марсом і Юпітером; разом їхня маса набагато менша за масу Місяця. Поясом Койпера називають область крижаних тіл за Нептуном. Комета має ядро з льоду та пилу. Біля Сонця лід перетворюється на газ і утворює кому (хмару навколо ядра) та хвіст, спрямований від Сонця. Комета Галлея повертається приблизно кожні 76 років, востаннє її бачили в 1986 році. Астрономи вважають, що довгоперіодичні комети прилітають із далекої хмари Оорта, яку безпосередньо не спостерігали. Метеорити бувають кам’яні, залізні та залізокам’яні. Метеорний потік виникає, коли Земля перетинає рій частинок, часто залишених кометою: Персеїди видно в серпні.",
+			"example": "Щоб класифікувати тіло, ставте запитання по черзі. Чи є воно супутником планети? Якщо ні, чи воно кулясте завдяки власному тяжінню? Чи розчистило свою орбіту? Для трьох схожих слів дивіться на місце: у космосі це метеороїд, світна смужка в небі це метеор, камінь, знайдений на землі, це метеорит. Щодо хвоста комети спочатку позначте Сонце: хвіст спрямований від нього, навіть коли комета вже віддаляється.",
+			"mistakes": "Завдання: хлопець побачив яскраву смужку в нічному небі, а вранці сусід знайшов важкий темний камінь, що впав. Назвіть смужку та камінь. Крок 1: смужка є світлом в атмосфері, отже це метеор. Крок 2: камінь досяг землі, отже це метеорит. Крок 3: до входу в атмосферу він був метеороїдом. Відповідь: метеор і метеорит. Спробуйте самі: комета віддаляється від Сонця. Її хвіст рухається попереду ядра чи позаду? (Відповідь: попереду, бо спрямований від Сонця.)",
+			"practice": "Астероїдна небезпека справжня, але великі зіткнення трапляються дуже рідко. У 1908 році тіло вибухнуло над річкою Тунгуска та повалило ліс; у 2013 році об’єкт близько 20 м завширшки вибухнув над Челябінськом. Дуже велике зіткнення приблизно 66 мільйонів років тому пов’язують із вимиранням динозаврів. Учені шукають у небі небезпечні тіла, а в 2022 році місія DART ударом змінила орбіту маленького супутника астероїда. Типові помилки: називати метеор падаючою зорею, хоча зорі не падають; думати, що пояс астероїдів такий щільний, що апарат крізь нього не пролетить; вважати, що хвіст комети завжди тягнеться позаду.",
+			"related": "Будова та походження Сонячної системи (#83); Планети-гіганти та їхні супутники (#97); Планети земної групи (#93)"
+		}
+	}
+}

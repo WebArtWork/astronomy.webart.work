@@ -1,0 +1,52 @@
+{
+	"n": 42,
+	"slug": "042-solar-and-lunar-eclipses",
+	"title": {
+		"en": "Solar and lunar eclipses",
+		"ua": "Сонячні та місячні затемнення"
+	},
+	"short": {
+		"en": "An eclipse happens when the Sun, the Earth and the Moon are almost on one line. In a solar eclipse the Moon covers the Sun and its shadow falls on the Earth: this is possible only at the new Moon. In a lunar eclipse the Moon enters the shadow of the Earth: this happens only at the full Moon. For example, during a total lunar eclipse the Moon often looks reddish.",
+		"ua": "Затемнення відбувається, коли Сонце, Земля та Місяць опиняються майже на одній прямій. Під час сонячного затемнення Місяць закриває Сонце, а його тінь падає на Землю: це можливо лише в новий Місяць. Під час місячного затемнення Місяць заходить у тінь Землі: таке буває лише в повню. Наприклад, під час повного місячного затемнення Місяць часто має червонуватий колір."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Eclipses once frightened people, but they also taught them a lot. Aristotle noted that the edge of the Earth’s shadow on the Moon is always round and concluded that the Earth is a sphere. Total solar eclipses made it possible to study the solar corona, and in 1919 observations during an eclipse confirmed that gravity bends light.",
+			"rules": "The Earth and the Moon are dark bodies, so each casts a shadow in the direction away from the Sun. It has a dark central part, the umbra, from which the Sun is not seen at all, and a lighter outer part, the penumbra, from which part of the Sun is seen. The Sun is about 400 times larger than the Moon and about 400 times farther, so in the sky both disks look almost the same size. The Moon’s orbit is tilted to the plane of the ecliptic by about 5°. Therefore at most new and full Moons the Moon passes above or below the needed line, and there is no eclipse. Eclipses occur only when the new or full Moon is near the nodes, the points where its orbit crosses the ecliptic plane.",
+			"method": "A total solar eclipse is seen by observers in the Moon’s umbra, a partial one by those in the penumbra. An annular eclipse happens when the Moon is near its farthest point, looks smaller than the Sun, and a bright ring remains around it. A lunar eclipse is total when the Moon is wholly in the Earth’s umbra, partial when only part of it is there, and penumbral when it passes only through the penumbra. The reddish color comes from sunlight refracted by the Earth’s atmosphere. A total solar eclipse is seen from a narrow strip no more than a few hundred kilometers wide and lasts a few minutes. A lunar eclipse is seen from the whole night side of the Earth, and its total phase can last more than an hour. At least two solar eclipses happen every year, but a total one returns to the same place on average only once in several hundred years. During the total phase it becomes dark, and the corona, the outer atmosphere of the Sun, appears around the black disk.",
+			"example": "First find which body casts the shadow and which is covered. Moon in the middle: a solar eclipse and the new Moon. Earth in the middle: a lunar eclipse and the full Moon. Then look where the observer or the Moon is: in the umbra or in the penumbra. Remember also that an eclipse develops gradually: the partial phase takes much longer than the total one.",
+			"mistakes": "Task: at night people saw the full Moon slowly darken on one side and then turn reddish. What did they see? A full Moon means that the Earth is between the Sun and the Moon. So it is a lunar eclipse. First only a part of the Moon was in the umbra, which is the partial phase, and then the whole Moon entered it, which is the total phase. Try it: by day a dark disk covered the Sun, leaving a bright ring. What eclipse is it? (Answer: an annular solar eclipse.)",
+			"practice": "Never look at the Sun without a special solar filter, even when it is almost covered: you can permanently damage your eyes. Sunglasses, smoked glass or film do not protect. Safe ways are certified glasses for observing the Sun, or watching its image on a screen, made through a small hole in a sheet of cardboard. Binoculars and telescopes need a filter in front of the lens. A lunar eclipse is safe to watch with the naked eye. Common mistakes: confusing lunar eclipses with the phases of the Moon; expecting a solar eclipse at every new Moon.",
+			"related": "Motion and phases of the Moon (#40); The path of the Sun and the ecliptic (#26); Solar activity (#118)"
+		},
+		"ua": {
+			"idea": "Колись затемнення лякали людей, але вони багато чого їх навчили. Арістотель помітив, що край земної тіні на Місяці завжди круглий, і дійшов висновку, що Земля кулеподібна. Повні сонячні затемнення дали змогу вивчати сонячну корону, а 1919 року спостереження під час затемнення підтвердили, що тяжіння викривляє світло.",
+			"rules": "Земля та Місяць є темними тілами, тому кожне з них відкидає тінь у бік від Сонця. Вона має темну центральну частину, власне тінь, звідки Сонця зовсім не видно, і світлішу зовнішню, півтінь, звідки видно частину Сонця. Сонце приблизно в 400 разів більше за Місяць і приблизно в 400 разів далі, тому на небі обидва диски здаються майже однаковими. Орбіта Місяця нахилена до площини екліптики приблизно на 5°. Тому в більшість нових і повних Місяців він проходить вище або нижче потрібної лінії, і затемнення немає. Затемнення відбуваються лише тоді, коли новий чи повний Місяць перебуває поблизу вузлів, точок перетину його орбіти з площиною екліптики.",
+			"method": "Повне сонячне затемнення бачать спостерігачі в місячній тіні, часткове ті, хто в півтіні. Кільцеподібне затемнення буває, коли Місяць поблизу найдальшої точки орбіти, виглядає меншим за Сонце, і навколо нього залишається яскраве кільце. Місячне затемнення повне, коли весь Місяць у тіні Землі, часткове, коли там лише його частина, і півтіньове, коли він проходить тільки крізь півтінь. Червонуватий колір створює сонячне світло, заломлене земною атмосферою. Повне сонячне затемнення видно з вузької смуги завширшки щонайбільше кілька сотень кілометрів, і триває воно кілька хвилин. Місячне затемнення видно з усієї нічної півкулі Землі, а його повна фаза може тривати понад годину. Щороку буває щонайменше два сонячні затемнення, але повне повертається в те саме місце в середньому лише раз на кілька сотень років. Під час повної фази стає темно, а навколо чорного диска з’являється корона, зовнішня частина атмосфери Сонця.",
+			"example": "Спочатку з’ясуйте, яке тіло відкидає тінь і яке затемнюється. Місяць посередині: сонячне затемнення і новий Місяць. Земля посередині: місячне затемнення і повня. Потім визначте, де перебуває спостерігач або Місяць: у тіні чи в півтіні. Пам’ятайте також, що затемнення розвивається поступово: часткові фази тривають значно довше за повну.",
+			"mistakes": "Завдання: уночі люди бачили, як повний Місяць поступово темнішав з одного боку, а потім став червонуватим. Що вони спостерігали? Повний Місяць означає, що Земля перебуває між Сонцем і Місяцем. Отже, це місячне затемнення. Спершу в тіні була лише частина Місяця, тобто тривала часткова фаза, а потім у неї зайшов увесь Місяць, і настала повна фаза. Спробуйте самі: удень темний диск закрив Сонце, залишивши яскраве кільце. Яке це затемнення? (Відповідь: кільцеподібне сонячне.)",
+			"practice": "Ніколи не дивіться на Сонце без спеціального сонячного фільтра, навіть коли воно майже закрите: можна назавжди пошкодити зір. Сонцезахисні окуляри, закопчене скло чи фотоплівка не захищають. Безпечно користуватися сертифікованими окулярами для спостереження Сонця або дивитися на його зображення на екрані, утворене малим отвором у картоні. Біноклю та телескопу потрібен фільтр перед об’єктивом. Місячне затемнення можна безпечно спостерігати неозброєним оком. Типові помилки: плутати місячні затемнення з фазами Місяця; чекати сонячного затемнення в кожен новий Місяць.",
+			"related": "Рух і фази Місяця (#40); Видимий рух Сонця та екліптика (#26); Сонячна активність (#118)"
+		}
+	}
+}

@@ -1,0 +1,242 @@
+[
+	{
+		"n": 2,
+		"slug": "002-objects-and-distances-in-astronomy",
+		"title": {
+			"en": "Objects and distances in astronomy",
+			"ua": "Об'єкти астрономії та одиниці відстані"
+		}
+	},
+	{
+		"n": 7,
+		"slug": "007-constellations-and-star-magnitudes",
+		"title": {
+			"en": "Constellations and star magnitudes",
+			"ua": "Сузір'я та зоряні величини"
+		}
+	},
+	{
+		"n": 18,
+		"slug": "018-the-celestial-sphere-and-coordinates",
+		"title": {
+			"en": "The celestial sphere and coordinates",
+			"ua": "Небесна сфера та небесні координати"
+		}
+	},
+	{
+		"n": 23,
+		"slug": "023-daily-motion-and-culmination-of-stars",
+		"title": {
+			"en": "Daily motion and culmination of stars",
+			"ua": "Добовий рух світил і кульмінація"
+		}
+	},
+	{
+		"n": 26,
+		"slug": "026-the-path-of-the-sun-and-the-ecliptic",
+		"title": {
+			"en": "The path of the Sun and the ecliptic",
+			"ua": "Видимий рух Сонця та екліптика"
+		}
+	},
+	{
+		"n": 30,
+		"slug": "030-time-in-astronomy",
+		"title": {
+			"en": "Time in astronomy",
+			"ua": "Час в астрономії"
+		}
+	},
+	{
+		"n": 35,
+		"slug": "035-calendars",
+		"title": {
+			"en": "Calendars",
+			"ua": "Календарі"
+		}
+	},
+	{
+		"n": 40,
+		"slug": "040-motion-and-phases-of-the-moon",
+		"title": {
+			"en": "Motion and phases of the Moon",
+			"ua": "Рух і фази Місяця"
+		}
+	},
+	{
+		"n": 42,
+		"slug": "042-solar-and-lunar-eclipses",
+		"title": {
+			"en": "Solar and lunar eclipses",
+			"ua": "Сонячні та місячні затемнення"
+		}
+	},
+	{
+		"n": 48,
+		"slug": "048-keplers-laws",
+		"title": {
+			"en": "Kepler's laws",
+			"ua": "Закони Кеплера"
+		}
+	},
+	{
+		"n": 50,
+		"slug": "050-masses-of-celestial-bodies",
+		"title": {
+			"en": "Masses of celestial bodies",
+			"ua": "Маси небесних тіл"
+		}
+	},
+	{
+		"n": 53,
+		"slug": "053-distances-and-sizes-parallax",
+		"title": {
+			"en": "Distances and sizes: parallax",
+			"ua": "Відстані й розміри: паралакс"
+		}
+	},
+	{
+		"n": 71,
+		"slug": "071-telescopes-and-observatories",
+		"title": {
+			"en": "Telescopes and observatories",
+			"ua": "Телескопи та обсерваторії"
+		}
+	},
+	{
+		"n": 77,
+		"slug": "077-radiation-and-spectra",
+		"title": {
+			"en": "Radiation and spectra",
+			"ua": "Випромінювання та спектри"
+		}
+	},
+	{
+		"n": 83,
+		"slug": "083-structure-and-origin-of-the-solar-system",
+		"title": {
+			"en": "Structure and origin of the Solar System",
+			"ua": "Будова та походження Сонячної системи"
+		}
+	},
+	{
+		"n": 90,
+		"slug": "090-the-earth-the-moon-and-tides",
+		"title": {
+			"en": "The Earth, the Moon and tides",
+			"ua": "Земля, Місяць і припливи"
+		}
+	},
+	{
+		"n": 93,
+		"slug": "093-terrestrial-planets",
+		"title": {
+			"en": "Terrestrial planets",
+			"ua": "Планети земної групи"
+		}
+	},
+	{
+		"n": 97,
+		"slug": "097-giant-planets-and-their-moons",
+		"title": {
+			"en": "Giant planets and their moons",
+			"ua": "Планети-гіганти та їхні супутники"
+		}
+	},
+	{
+		"n": 105,
+		"slug": "105-dwarf-planets-and-small-bodies",
+		"title": {
+			"en": "Dwarf planets and small bodies",
+			"ua": "Карликові планети й малі тіла"
+		}
+	},
+	{
+		"n": 114,
+		"slug": "114-structure-of-the-sun-and-its-energy",
+		"title": {
+			"en": "Structure of the Sun and its energy",
+			"ua": "Будова Сонця та джерело його енергії"
+		}
+	},
+	{
+		"n": 118,
+		"slug": "118-solar-activity",
+		"title": {
+			"en": "Solar activity",
+			"ua": "Сонячна активність"
+		}
+	},
+	{
+		"n": 125,
+		"slug": "125-properties-of-stars",
+		"title": {
+			"en": "Properties of stars",
+			"ua": "Характеристики зір"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-the-hertzsprung-russell-diagram",
+		"title": {
+			"en": "The Hertzsprung-Russell diagram",
+			"ua": "Діаграма Герцшпрунга і Рассела"
+		}
+	},
+	{
+		"n": 141,
+		"slug": "141-birth-and-life-of-stars",
+		"title": {
+			"en": "Birth and life of stars",
+			"ua": "Народження та життя зір"
+		}
+	},
+	{
+		"n": 145,
+		"slug": "145-white-dwarfs-neutron-stars-and-black-holes",
+		"title": {
+			"en": "White dwarfs, neutron stars and black holes",
+			"ua": "Білі карлики, нейтронні зорі та чорні діри"
+		}
+	},
+	{
+		"n": 154,
+		"slug": "154-our-galaxy",
+		"title": {
+			"en": "Our Galaxy",
+			"ua": "Наша Галактика"
+		}
+	},
+	{
+		"n": 164,
+		"slug": "164-types-of-galaxies-and-active-nuclei",
+		"title": {
+			"en": "Types of galaxies and active nuclei",
+			"ua": "Типи галактик та активні ядра"
+		}
+	},
+	{
+		"n": 168,
+		"slug": "168-hubbles-law-and-the-expanding-universe",
+		"title": {
+			"en": "Hubble's law and the expanding Universe",
+			"ua": "Закон Габбла та розширення Всесвіту"
+		}
+	},
+	{
+		"n": 176,
+		"slug": "176-the-big-bang-and-the-evolution-of-the-universe",
+		"title": {
+			"en": "The Big Bang and the evolution of the Universe",
+			"ua": "Великий Вибух та еволюція Всесвіту"
+		}
+	},
+	{
+		"n": 186,
+		"slug": "186-exoplanets-and-the-search-for-life",
+		"title": {
+			"en": "Exoplanets and the search for life",
+			"ua": "Екзопланети та пошук життя"
+		}
+	}
+]

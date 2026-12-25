@@ -1,0 +1,52 @@
+{
+	"n": 23,
+	"slug": "023-daily-motion-and-culmination-of-stars",
+	"title": {
+		"en": "Daily motion and culmination of stars",
+		"ua": "Добовий рух світил і кульмінація"
+	},
+	"short": {
+		"en": "Because the Earth rotates, the stars seem to move in circles around the celestial pole during a day. When a star crosses the celestial meridian at its highest point, this is its upper culmination. The height of the north celestial pole above the horizon equals the latitude of the place. For example, at 50° N a star with declination +10° culminates at a height of 50°. That is the best time to observe it.",
+		"ua": "Через обертання Землі зорі протягом доби ніби рухаються колами навколо полюса світу. Коли світило перетинає небесний меридіан у найвищій точці, це його верхня кульмінація. Висота Північного полюса світу над горизонтом дорівнює широті місця. Наприклад, на 50° пн. ш. зоря зі схиленням +10° кульмінує на висоті 50°. Саме тоді світило найзручніше спостерігати."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The daily motion of the sky helped people tell time and find directions long before compasses and watches. Sailors found their latitude by the height of Polaris, which stays close to the north celestial pole. Knowing the height at culmination, astronomers still decide today when and from where a star is best observed.",
+			"rules": "The Earth turns from west to east, so the sky seems to turn from east to west. Each star describes a circle parallel to the celestial equator. Some stars rise on the eastern side of the horizon and set on the western side. Stars close to the visible pole never set, and stars close to the other pole never rise. One turn of the sky takes a little less than 24 hours. Looking north, you see the stars circle the pole counterclockwise.",
+			"method": "The height of the north celestial pole h equals the latitude φ: h = φ. Culmination is the crossing of the celestial meridian; in the upper one the star is highest. In the Northern Hemisphere, if the star culminates south of the zenith (its declination δ is less than φ), h = 90° - φ + δ. If it culminates north of the zenith (δ is greater than φ), h = 90° + φ - δ. When δ = φ, it passes through the zenith, h = 90°. A star never sets if δ is greater than 90° - φ. Only stars on the celestial equator rise exactly in the east and set exactly in the west. The lowest point of the daily circle on the meridian is called the lower culmination.",
+			"example": "Write down φ and δ with their signs. Compare them: δ less than φ means the first formula, δ greater than φ the second. Substitute the numbers and check that the height is not more than 90°. To find the latitude from a star that culminated south of the zenith: φ = 90° - h + δ. To find the declination of such a star: δ = h + φ - 90°. At latitude φ in the Northern Hemisphere it helps to find first the height of the highest point of the celestial equator, 90° - φ, and then add the declination. If the sum is more than 90°, the star culminates north of the zenith, and subtracting the sum from 180° gives the right height.",
+			"mistakes": "Problem 1: find the height of a star with declination +39° in upper culmination at 50° N. Since 39° is less than 50°, the star culminates south of the zenith: h = 90° - 50° + 39° = 79°. Problem 2: a star with declination +15° culminates south of the zenith at a height of 65°. Find the latitude: φ = 90° - 65° + 15° = 40° N. Check: 90° - 40° + 15° = 65°. Try it: at what height does a star with declination +62° culminate at 50° N? (Answer: 78°, north of the zenith.)",
+			"practice": "These formulas are for the Northern Hemisphere and do not take into account the bending of light in the atmosphere, which slightly raises objects near the horizon. At the North Pole of the Earth stars move parallel to the horizon and neither rise nor set, while on the equator all stars rise and set. Common mistakes: using one formula for a star north of the zenith; losing the minus sign of a negative declination; thinking that all stars rise exactly in the east.",
+			"related": "The celestial sphere and coordinates (#18); The path of the Sun and the ecliptic (#26); Time in astronomy (#30)"
+		},
+		"ua": {
+			"idea": "Добовий рух неба допомагав людям визначати час і напрямки задовго до компасів і годинників. Моряки знаходили свою широту за висотою Полярної зорі, що тримається близько до Північного полюса світу. Знаючи висоту зорі в кульмінації, астрономи й сьогодні визначають, коли та звідки її найкраще спостерігати.",
+			"rules": "Земля обертається із заходу на схід, тому небо ніби обертається зі сходу на захід. Кожна зоря описує коло, паралельне небесному екватору. Одні зорі сходять на східному боці горизонту й заходять на західному. Зорі біля видимого полюса ніколи не заходять, а зорі біля протилежного ніколи не сходять. Один оберт неба триває трохи менше за 24 години. Дивлячись на північ, ви побачите, що зорі обертаються навколо полюса проти годинникової стрілки.",
+			"method": "Висота Північного полюса світу h дорівнює широті φ: h = φ. Кульмінацією називають перетин світилом небесного меридіана; у верхній кульмінації воно найвище. У Північній півкулі, якщо світило кульмінує на південь від зеніту (його схилення δ менше за φ), h = 90° - φ + δ. Якщо воно кульмінує на північ від зеніту (δ більше за φ), h = 90° + φ - δ. Коли δ = φ, воно проходить через зеніт, h = 90°. Зоря не заходить, якщо δ більше за 90° - φ. Лише зорі на небесному екваторі сходять точно на сході й заходять точно на заході. Нижчу точку добового кола на меридіані називають нижньою кульмінацією.",
+			"example": "Запишіть φ і δ з їхніми знаками. Порівняйте їх: якщо δ менше за φ, беріть першу формулу, якщо більше, другу. Підставте числа й перевірте, що висота не перевищує 90°. Щоб знайти широту за зорею, яка кульмінувала на південь від зеніту: φ = 90° - h + δ. Щоб знайти схилення такої зорі: δ = h + φ - 90°. Для широти φ у Північній півкулі корисно спершу знайти висоту найвищої точки небесного екватора, 90° - φ, а потім додати схилення. Якщо сума перевищує 90°, світило кульмінує на північ від зеніту, і правильну висоту дає віднімання цієї суми від 180°.",
+			"mistakes": "Задача 1: визначте висоту зорі зі схиленням +39° у верхній кульмінації на 50° пн. ш. Оскільки 39° менше за 50°, зоря кульмінує на південь від зеніту: h = 90° - 50° + 39° = 79°. Задача 2: зоря зі схиленням +15° кульмінує на південь від зеніту на висоті 65°. Визначте широту: φ = 90° - 65° + 15° = 40° пн. ш. Перевірка: 90° - 40° + 15° = 65°. Спробуйте самі: на якій висоті кульмінує зоря зі схиленням +62° на 50° пн. ш.? (Відповідь: 78°, на північ від зеніту.)",
+			"practice": "Ці формули записані для Північної півкулі й не враховують заломлення світла в атмосфері, яке трохи піднімає світила біля горизонту. На Північному полюсі Землі зорі рухаються паралельно горизонту, не сходять і не заходять, а на екваторі всі зорі сходять і заходять. Типові помилки: застосовувати одну формулу для зорі на північ від зеніту; губити мінус від’ємного схилення; вважати, що всі зорі сходять точно на сході.",
+			"related": "Небесна сфера та небесні координати (#18); Видимий рух Сонця та екліптика (#26); Час в астрономії (#30)"
+		}
+	}
+}

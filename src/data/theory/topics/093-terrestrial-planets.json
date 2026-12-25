@@ -1,0 +1,52 @@
+{
+	"n": 93,
+	"slug": "093-terrestrial-planets",
+	"title": {
+		"en": "Terrestrial planets",
+		"ua": "Планети земної групи"
+	},
+	"short": {
+		"en": "Mercury, Venus, the Earth and Mars are the terrestrial planets. They are small, rocky and dense, with a solid surface and few moons or none. Their conditions differ greatly. Mercury has almost no atmosphere, Venus is wrapped in thick carbon dioxide, and Mars has thin cold air. Because of a strong greenhouse effect, Venus is hotter than Mercury, although it is farther from the Sun.",
+		"ua": "Меркурій, Венера, Земля та Марс утворюють земну групу планет. Вони невеликі, кам’янисті й густі, мають тверду поверхню та мало супутників або не мають жодного. Умови на них дуже різні. Меркурій майже без атмосфери, Венера оповита густим вуглекислим газом, а на Марсі повітря розріджене й холодне. Через сильний парниковий ефект Венера гарячіша за Меркурій, хоча розташована далі від Сонця."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "These planets formed close to the Sun and are built in a similar way, so their differences show what makes a planet fit for life. Venus and Mars are natural examples of too strong and too weak a greenhouse effect. In 1877 Asaph Hall discovered the two moons of Mars.",
+			"rules": "The fate of a planet depends mainly on its distance from the Sun, its mass and its atmosphere. A small planet has weak gravity and loses gas more easily. The greenhouse effect works like this: sunlight passes through the atmosphere and warms the surface, the surface gives off infrared radiation, and gases such as carbon dioxide and water vapor absorb it and send part of it back down. Without it the average temperature of the Earth would be about -18 °C instead of about +15 °C.",
+			"method": "Mercury: 0.39 AU from the Sun, the smallest planet, a year of 88 days, a large iron core, many craters, almost no atmosphere, from about +430 °C by day to -180 °C at night. Venus: 0.72 AU, almost the size of the Earth, air about 96% carbon dioxide, pressure about 90 times the Earth’s, about 460 °C, clouds with droplets of sulfuric acid, very slow rotation in the opposite direction to most planets. Mars: 1.5 AU, about half the Earth’s diameter, red because of iron oxides, thin carbon dioxide air with pressure below 1% of the Earth’s, average about -60 °C, a day of about 24 hours 40 minutes, seasons, polar caps of water ice and frozen carbon dioxide. Olympus Mons on Mars is a giant volcano about 22 km high. The moons of Mars, Phobos and Deimos, are small and irregular in shape.",
+			"example": "When you compare planets, go through the same list: distance from the Sun, size, atmosphere, temperature, surface, moons. Explain the temperature in two steps. First, the farther a planet is, the less solar energy each square meter gets: it falls as the square of the distance. Second, check the atmosphere. A thick atmosphere with greenhouse gases keeps heat and smooths the difference between day and night. A very thin one does neither.",
+			"mistakes": "Task: Venus is farther from the Sun than Mercury. Why is its surface hotter? Step 1: compare the distances, 0.72 AU and 0.39 AU. By distance alone, Venus gets several times less energy per square meter. Step 2: compare the atmospheres. Mercury has almost none, so it quickly loses heat at night. Venus has a very dense layer of carbon dioxide and thick clouds. Step 3: this layer lets some sunlight reach the surface but hardly lets heat out. Answer: a powerful greenhouse effect. Try it: how many times less solar energy per square meter does a planet at 2 AU get than one at 1 AU? (Answer: 4 times.)",
+			"practice": "Temperatures are approximate and change with place and time. There are signs that rivers and lakes of liquid water existed on ancient Mars, but whether life ever appeared there is still unknown. Common mistakes: calling Mercury the hottest planet; thinking Mars is hot because it is red; believing that the greenhouse effect is only harmful, although without it the Earth would be frozen. Venus can be seen as a bright morning or evening object. Never point a telescope near the Sun to find Mercury or Venus without a specialist: looking at the Sun without a special filter can blind you.",
+			"related": "The Earth, the Moon and tides (#90); Giant planets and their moons (#97); Structure and origin of the Solar System (#83)"
+		},
+		"ua": {
+			"idea": "Ці планети утворилися близько до Сонця й мають схожу будову, тому їхні відмінності показують, що робить планету придатною для життя. Венера та Марс є природними прикладами надто сильного й надто слабкого парникового ефекту. У 1877 році Асаф Голл відкрив два супутники Марса.",
+			"rules": "Доля планети залежить насамперед від відстані до Сонця, її маси та атмосфери. Мала планета має слабке тяжіння й легше втрачає гази. Парниковий ефект діє так: сонячне світло проходить крізь атмосферу й нагріває поверхню, поверхня випромінює інфрачервоні промені, а такі гази, як вуглекислий газ і водяна пара, поглинають їх і частину повертають униз. Без нього середня температура Землі була б близько -18 °C замість близько +15 °C.",
+			"method": "Меркурій: 0,39 а. о. від Сонця, найменша планета, рік триває 88 діб, велике залізне ядро, багато кратерів, майже немає атмосфери, приблизно від +430 °C удень до -180 °C уночі. Венера: 0,72 а. о., майже такого розміру, як Земля, повітря приблизно на 96% з вуглекислого газу, тиск приблизно в 90 разів більший за земний, близько 460 °C, хмари з крапельками сірчаної кислоти, дуже повільне обертання у зворотний бік порівняно з більшістю планет. Марс: 1,5 а. о., діаметр приблизно вдвічі менший за земний, червоний через оксиди заліза, розріджена вуглекисла атмосфера з тиском менш як 1% земного, середня температура близько -60 °C, доба близько 24 годин 40 хвилин, є пори року та полярні шапки з водяного льоду й замерзлого вуглекислого газу. Олімп на Марсі є велетенським вулканом заввишки близько 22 км. Супутники Марса Фобос і Деймос малі та неправильної форми.",
+			"example": "Порівнюючи планети, ідіть за одним переліком: відстань від Сонця, розмір, атмосфера, температура, поверхня, супутники. Температуру пояснюйте у два кроки. Перший: що далі планета, то менше сонячної енергії отримує кожен квадратний метр, і вона спадає як квадрат відстані. Другий: перевірте атмосферу. Густа атмосфера з парниковими газами утримує тепло та згладжує різницю між днем і ніччю. Дуже розріджена не робить ні того, ні іншого.",
+			"mistakes": "Завдання: Венера далі від Сонця, ніж Меркурій. Чому її поверхня гарячіша? Крок 1: порівняйте відстані, 0,72 а. о. та 0,39 а. о. Лише за відстанню Венера отримує в кілька разів менше енергії на квадратний метр. Крок 2: порівняйте атмосфери. На Меркурії її майже немає, тому вночі він швидко втрачає тепло. Венера має дуже густий шар вуглекислого газу та щільні хмари. Крок 3: цей шар пропускає частину сонячного світла до поверхні, але майже не випускає тепло. Відповідь: потужний парниковий ефект. Спробуйте самі: у скільки разів менше сонячної енергії на квадратний метр отримує планета на відстані 2 а. о., ніж на відстані 1 а. о.? (Відповідь: у 4 рази.)",
+			"practice": "Температури наближені й змінюються залежно від місця та часу. Є ознаки, що на давньому Марсі були річки й озера з рідкою водою, але чи виникало там життя, досі невідомо. Типові помилки: називати Меркурій найгарячішою планетою; вважати Марс гарячим через червоний колір; думати, що парниковий ефект лише шкодить, хоча без нього Земля замерзла б. Венеру видно як яскраве ранкове або вечірнє світило. Не наводьте телескоп біля Сонця, шукаючи Меркурій чи Венеру, без фахівця: погляд на Сонце без спеціального фільтра може позбавити зору.",
+			"related": "Земля, Місяць і припливи (#90); Планети-гіганти та їхні супутники (#97); Будова та походження Сонячної системи (#83)"
+		}
+	}
+}

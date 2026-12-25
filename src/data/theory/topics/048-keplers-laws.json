@@ -1,0 +1,52 @@
+{
+	"n": 48,
+	"slug": "048-keplers-laws",
+	"title": {
+		"en": "Kepler's laws",
+		"ua": "Закони Кеплера"
+	},
+	"short": {
+		"en": "Johannes Kepler found three laws of planetary motion. A planet moves along an ellipse with the Sun at one focus. It moves faster near the Sun and slower far from it. The farther a planet is, the longer its year: the square of the period is proportional to the cube of the semi-major axis. For example, a body with a semi-major axis of 4 AU needs 8 years for one orbit.",
+		"ua": "Йоганн Кеплер відкрив три закони руху планет. Планета рухається по еліпсу, в одному з фокусів якого перебуває Сонце. Поблизу Сонця вона летить швидше, а далеко від нього повільніше. Що далі планета, то довший її рік: квадрат періоду пропорційний кубу великої півосі. Наприклад, тіло з великою піввіссю 4 а. о. робить один оберт за 8 років."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The laws describe how planets, asteroids and comets move and make it possible to predict their positions. Kepler derived them from the precise observations of Tycho Brahe, mainly of Mars. The first two laws were published in 1609 and the third in 1619. Later Newton explained them by the law of universal gravitation.",
+			"rules": "The first law: every planet moves along an ellipse, and the Sun is at one of its foci. An ellipse is a stretched circle with two special points, the foci. The second law: the line joining the Sun and the planet sweeps out equal areas in equal times. So near the Sun, where this line is short, the planet must move faster, and far from the Sun slower. The third law: the squares of the sidereal periods of planets are proportional to the cubes of the semi-major axes of their orbits. How stretched an ellipse is, is described by the eccentricity e: it is zero for a circle, and the closer it is to one, the more elongated the ellipse. The orbits of most planets are close to circles.",
+			"method": "The semi-major axis a is half of the longest diameter of the ellipse, it is also the mean distance from the Sun. The nearest point of an orbit to the Sun is perihelion, the farthest one is aphelion. The speed is greatest at perihelion and least at aphelion. The astronomical unit, 1 AU ≈ 150 million km, is the semi-major axis of the Earth’s orbit. For two planets the third law is written as T1² : T2² = a1³ : a2³. If the period is measured in years and the axis in astronomical units, for bodies orbiting the Sun it becomes simply T² = a³. The perihelion and aphelion distances together give the longest diameter: a equals half of their sum. The Earth passes perihelion in early January and aphelion in early July. The distance at perihelion equals a(1 - e), and at aphelion a(1 + e). For the Earth these are about 147 and 152 million km.",
+			"example": "Decide what is given. To find the period, cube the semi-major axis and take the square root. To find the axis, square the period and take the cube root. If perihelion and aphelion distances are given, first add them and divide by two. Check the answer: a body farther than the Earth must have a period longer than one year, and T² must equal a³. The third law also gives the scale of the Solar System: from the measured period of a planet one can find its distance from the Sun in astronomical units.",
+			"mistakes": "Problem 1: the semi-major axis of an asteroid’s orbit is 4 AU. Find its period. By the third law T² = 4³ = 64, so T = 8 years. Problem 2: a comet orbits the Sun in 27 years, and its distance at perihelion is 2 AU. Find the distance at aphelion. First a³ = 27² = 729, so a = 9 AU. The sum of the two distances equals 2a = 18 AU. So the aphelion distance is 18 - 2 = 16 AU. Try it: find the period of a body with a = 16 AU. (Answer: 64 years.)",
+			"practice": "The formula T² = a³ works only for bodies going around the Sun and only in years and astronomical units. For satellites of a planet the coefficient is different. Common mistakes: putting the Sun at the center of the ellipse; thinking that the period grows in proportion to the distance; mixing up perihelion and aphelion; believing that the seasons on the Earth are caused by the changing distance to the Sun.",
+			"related": "Masses of celestial bodies (#50); Structure and origin of the Solar System (#83); Dwarf planets and small bodies (#105)"
+		},
+		"ua": {
+			"idea": "Ці закони описують, як рухаються планети, астероїди та комети, і дають змогу передбачати їхні положення. Кеплер вивів їх із точних спостережень Тихо Браге, насамперед за Марсом. Перші два закони опубліковано 1609 року, третій 1619 року. Згодом Ньютон пояснив їх законом всесвітнього тяжіння.",
+			"rules": "Перший закон: кожна планета рухається по еліпсу, в одному з фокусів якого перебуває Сонце. Еліпс є витягнутим колом із двома особливими точками, фокусами. Другий закон: радіус-вектор, що сполучає Сонце з планетою, за рівні проміжки часу описує рівні площі. Тому поблизу Сонця, де цей відрізок короткий, планета мусить рухатися швидше, а далеко від Сонця повільніше. Третій закон: квадрати сидеричних періодів обертання планет пропорційні кубам великих півосей їхніх орбіт. Ступінь витягнутості еліпса описує ексцентриситет e: для кола він дорівнює нулю, а що ближчий він до одиниці, то витягнутіший еліпс. Орбіти більшості планет близькі до кола.",
+			"method": "Велика піввісь a дорівнює половині найдовшого діаметра еліпса, вона ж є середньою відстанню від Сонця. Найближчу до Сонця точку орбіти називають перигелієм, найдальшу афелієм. Швидкість найбільша в перигелії та найменша в афелії. Астрономічна одиниця, 1 а. о. ≈ 150 млн км, дорівнює великій півосі земної орбіти. Для двох планет третій закон записують так: T1² : T2² = a1³ : a2³. Якщо період виражати в роках, а піввісь в астрономічних одиницях, то для тіл, що обертаються навколо Сонця, він набуває простого вигляду T² = a³. Відстані в перигелії та афелії разом дають найдовший діаметр: a дорівнює половині їхньої суми. Земля проходить перигелій на початку січня, а афелій на початку липня. Відстань у перигелії дорівнює a(1 - e), а в афелії a(1 + e). Для Землі це приблизно 147 і 152 млн км.",
+			"example": "З’ясуйте, що дано. Щоб знайти період, піднесіть велику піввісь до куба й добудьте квадратний корінь. Щоб знайти піввісь, піднесіть період до квадрата й добудьте кубічний корінь. Якщо дано відстані в перигелії та афелії, спершу додайте їх і поділіть на два. Перевірте відповідь: тіло, дальше за Землю, повинно мати період понад один рік, а T² має дорівнювати a³. Третій закон дає також масштаб Сонячної системи: за виміряним періодом планети можна знайти її відстань від Сонця в астрономічних одиницях.",
+			"mistakes": "Задача 1: велика піввісь орбіти астероїда 4 а. о. Визначте період його обертання. За третім законом T² = 4³ = 64, отже T = 8 років. Задача 2: комета обертається навколо Сонця за 27 років, а в перигелії перебуває на відстані 2 а. о. Визначте відстань в афелії. Спочатку a³ = 27² = 729, отже a = 9 а. о. Сума двох відстаней дорівнює 2a = 18 а. о. Тому відстань в афелії 18 - 2 = 16 а. о. Спробуйте самі: визначте період тіла з a = 16 а. о. (Відповідь: 64 роки.)",
+			"practice": "Формула T² = a³ придатна лише для тіл, що обертаються навколо Сонця, і тільки в роках та астрономічних одиницях. Для супутників планет коефіцієнт інший. Типові помилки: розміщувати Сонце в центрі еліпса; вважати, що період зростає пропорційно відстані; плутати перигелій та афелій; думати, що пори року на Землі виникають через зміну відстані до Сонця.",
+			"related": "Маси небесних тіл (#50); Будова та походження Сонячної системи (#83); Карликові планети й малі тіла (#105)"
+		}
+	}
+}

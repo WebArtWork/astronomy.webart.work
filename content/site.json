@@ -1,63 +1,63 @@
 {
-	"name": "Astronomy",
-	"title": "Astronomy | Learn it, practise it, prove it",
-	"description": "Astronomy for Ukrainian school students: {theories} lessons from the night sky to the Big Bang, in Ukrainian and English, with practice and problems.",
+	"name": "Астрономія",
+	"title": "Астрономія | Вивчайте й практикуйтеся",
+	"description": "Астрономія для школярів України: {theories} уроків від нічного неба до Великого вибуху, з вправами українською та англійською.",
 	"siteUrl": "https://astronomy.webart.work",
 	"image": "/seo/cover.jpg",
-	"logo": "/logo.svg",
+	"logo": "/logo.png",
 	"pages": {
 		"/theory": {
-			"title": "Astronomy theories",
-			"description": "Explore all {theories} Astronomy theories across {topics} topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з астрономії",
+			"description": "{theories} уроків із {topics} тем астрономії. Читайте короткі й докладні пояснення.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Astronomy theories",
+			"title": "Короткі теорії з астрономії",
 			"robots": "noindex, nofollow"
 		},
 		"/theory/print/full": {
-			"title": "Print full Astronomy theories",
+			"title": "Повні теорії з астрономії",
 			"robots": "noindex, nofollow"
 		},
 		"/practice": {
-			"title": "Astronomy practice",
-			"description": "Astronomy questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з астрономії",
+			"description": "Відповідайте на запитання до уроків з астрономії, одразу перевіряйте відповіді й стежте за своїм рейтингом.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Astronomy climb",
-			"description": "Astronomy questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Розв’язуйте завдання з астрономії, підібрані за вашим рівнем. Правильні відповіді підвищують рейтинг.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Astronomy World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ астрономії",
+			"description": "Досліджуйте віртуальну залу астрономії, читайте уроки в тематичних кімнатах і розв’язуйте завдання за столами.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Astronomy handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Дізнайтеся, як застосунок «Астрономія» обробляє дані облікового запису та зберігає поступ у навчанні.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Astronomy learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зверніться до команди застосунку «Астрономія» із запитанням або повідомте про проблему.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Astronomy.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії на програмне забезпечення та подяки проєктам, на яких побудовано застосунок «Астрономія».",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Astronomy profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		}
 	}
 }
